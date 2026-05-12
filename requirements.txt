@@ -1,4 +1,3 @@
-
 flask
 streamlit
 scikit-learn
@@ -6,3 +5,7 @@ pandas
 textblob
 requests
 mysql-connector-python
+matplotlib
+numpy
+pillow
+shap
